@@ -1,0 +1,9 @@
+[package]
+name = "rfiglet"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency Rust CLI that renders FIGlet text with smooth rainbow ANSI colors."
+
+[[bin]]
+name = "rfiglet"
+path = "src/main.rs"
